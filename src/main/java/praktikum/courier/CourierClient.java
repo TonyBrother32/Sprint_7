@@ -10,7 +10,6 @@ import java.net.HttpURLConnection;
 import java.util.Map;
 
 import static junit.framework.TestCase.assertTrue;
-//import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class CourierClient extends Client {
     @Step("курьер залогинился")
@@ -66,7 +65,7 @@ public class CourierClient extends Client {
                 .statusCode(HttpURLConnection.HTTP_OK)
                 .extract()
                 .path("ok");
-        assertTrue("Курьер не был удалён", deleted );
+        assertTrue("Курьер не был удалён", deleted);
     }
 
     @Step("Проверить ошибку: пустое поле при создании курьера")
